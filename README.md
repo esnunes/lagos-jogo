@@ -1,4 +1,4 @@
-# Corrida no Lagos
+# Turma do Lagos
 
 Jogue em https://esnunes.github.io/lagos-jogo/
 
